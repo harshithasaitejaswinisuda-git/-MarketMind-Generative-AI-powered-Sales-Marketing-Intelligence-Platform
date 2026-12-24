@@ -1,32 +1,95 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MarketMind - Generative Sales & Marketing Hub</title>
+
+  <meta name="theme-color" content="#151515">
+  <meta name="description" content="MarketMind - Intelligent sales and marketing insights for smarter business growth.">
+
+  <title>MarketMind | Sales & Marketing Intelligence</title>
+
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#B3262D',
+              dark: '#151515',
+              black: '#090909',
+              white: '#FFFFFF',
+              muted: '#F5F5F5',
+              border: '#E5E5E5'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
       font-family: 'Inter', sans-serif;
-      background-color: #f8fafc;
+      background: #F5F5F5;
+      color: #151515;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    ::selection {
+      background: #B3262D;
+      color: #FFFFFF;
+    }
+
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #B3262D;
+      border-radius: 10px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #F5F5F5;
     }
   </style>
-<script type="importmap">
-{
-  "imports": {
-    "react/": "https://esm.sh/react@^19.2.4/",
-    "react": "https://esm.sh/react@^19.2.4",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
-    "recharts": "https://esm.sh/recharts@^3.7.0",
-    "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
+
+  <script type="importmap">
+  {
+    "imports": {
+      "react/": "https://esm.sh/react@^19.2.4/",
+      "react": "https://esm.sh/react@^19.2.4",
+      "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+      "recharts": "https://esm.sh/recharts@^3.7.0",
+      "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
+    }
   }
-}
-</script>
+  </script>
 </head>
+
 <body>
   <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
 </body>
 </html>
+```
